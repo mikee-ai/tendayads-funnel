@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+  body { margin: 0; padding: 0; background: #f4f0e8; -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 600px; margin: 0 auto; background: #ffffff; }
+  .inner { padding: 40px 36px 28px; font-family: Georgia, 'Times New Roman', serif; font-size: 17px; line-height: 1.7; color: #1a1612; }
+  .topbar { padding: 18px 36px; border-bottom: 1px solid #e9e3d4; font: 600 12px/1 -apple-system, BlinkMacSystemFont, system-ui, sans-serif; letter-spacing: 0.14em; text-transform: uppercase; color: #8e6a2c; }
+  .topbar a { color: #8e6a2c; text-decoration: none; }
+  .inner p { margin: 0 0 18px; }
+  .inner p:last-child { margin-bottom: 0; }
+  .inner a { color: #8e6a2c; text-decoration: underline; text-underline-offset: 2px; }
+  .inner strong { font-weight: 700; }
+  .inner em { font-style: italic; }
+  .inner code, .inner pre { font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 14.5px; background: #f7f3e7; color: #8e6a2c; padding: 1px 5px; border-radius: 3px; }
+  .inner pre { display: block; padding: 12px 14px; line-height: 1.55; white-space: pre-wrap; word-wrap: break-word; }
+  .footer { padding: 22px 36px 30px; font: 13px/1.55 -apple-system, BlinkMacSystemFont, system-ui, sans-serif; color: #8a8377; border-top: 1px solid #e9e3d4; background: #faf6ec; }
+  .footer a { color: #8a8377; }
+  .sig { padding: 8px 36px 28px; font-family: 'Newsreader', Georgia, serif; font-style: italic; color: #58504a; font-size: 16px; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar"><a href="{{BASE_URL}}/">10dayads.mikee.ai</a> &nbsp;&middot;&nbsp; day {{DAY}} / 30</div>
+    <div class="inner">
+{{BODY}}
+    </div>
+    <div class="sig">— Mikee</div>
+    <div class="footer">
+      You're getting this because you signed up at <a href="{{BASE_URL}}/">10dayads.mikee.ai</a>.
+      One short email every day for thirty days, then I stop.
+      &nbsp;<a href="{{UNSUB_URL}}">Unsubscribe</a>.
+    </div>
+  </div>
+</body>
+</html>

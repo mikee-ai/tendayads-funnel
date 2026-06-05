@@ -1,0 +1,21 @@
+# Either set this or export ANTHROPIC_API_KEY.
+anthropic_api_key: ""
+
+# Persistent Chromium profile dirs — one per account so cookies + 2FA
+# stick across runs. Each gets initialized on first launch.
+meta_profile_dir:     ~/.cache/pmf-agent/chrome-meta
+whatsapp_profile_dir: ~/.cache/pmf-agent/chrome-whatsapp
+chatgpt_profile_dir:  ~/.cache/pmf-agent/chrome-chatgpt
+
+# Google OAuth client_secret.json path for gspread (Ads tracking sheet).
+google_oauth_creds: ./config/google_oauth.json
+
+# The two Google Sheets the agent reads/writes.
+ads_dashboard_sheet_id:   ""    # from the URL of the Ads Tracking Dashboard you copied
+leads_dashboard_sheet_id: ""    # from the URL of the Leads & Sales Tracking Dashboard
+
+# Meta identifiers
+meta_ad_account_ids:
+  - "act_XXXXXXXXXXXX"
+meta_page_id:        "XXXXXXXXXXXXXXX"
+whatsapp_number:     "+1XXXXXXXXXX"

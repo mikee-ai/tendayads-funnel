@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Troubleshooting flowchart · 10dayads.mikee.ai</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&family=Newsreader:opsz,ital,wght@6..72,0,400..600;6..72,1,400..600&display=swap">
+  <link rel="stylesheet" href="/css/site.css">
+  <link rel="stylesheet" href="/css/support.css">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/favicon-180.png">
+<script src="/_mikee-nav.js" async></script><script src="/_mikee-tracking.js" async></script></head>
+<body>
+
+<header class="topbar">
+  <div class="container row">
+    <a href="/" class="logo">10dayads<span class="dot">.</span>mikee<span class="dot">.</span>ai</a>
+    <nav><a href="/#support">All support</a><a href="/#download" class="cta">Get the agent →</a></nav>
+  </div>
+</header>
+
+<main class="support-wrap">
+  <a href="/#support" class="back">&larr; All support materials</a>
+  <h1>Meta ads troubleshooting flowchart</h1>
+  <p class="subtitle">Climb top to bottom. Fix one rung at a time. See <a href="/course/09-read-the-numbers/">Module 09</a> for the full reasoning.</p>
+
+  <div class="card-section">
+    <h2>Healthy benchmark ranges</h2>
+    <ul>
+      <li><strong>CPM</strong> (cost per 1k impressions): <span class="num">$7&ndash;$30</span></li>
+      <li><strong>CTR</strong> (click-through rate): <span class="num">0.5%&ndash;2%</span></li>
+      <li><strong>CPC</strong> (link clicks): <span class="num">$0.50&ndash;$4</span></li>
+      <li><strong>CPL</strong> (cost per WhatsApp lead): <span class="num">&le; 10% of average new-client revenue</span></li>
+    </ul>
+  </div>
+
+  <div class="card-section">
+    <h2>The ladder</h2>
+<pre class="flow"><span class="h">CPM in $7-$30?</span>
+  <span class="red">NO</span>  &rarr; AUDIENCE problem
+         &middot; Remove interest layers (esp. tier-1 + interests stack)
+         &middot; Widen age, add neighboring location
+         &middot; Drop exclusions
+         &rarr; Relaunch, wait 72h, re-measure
+  <span class="green">YES</span> &rarr; check CTR
+
+<span class="h">CTR &ge; 0.5%?</span>
+  <span class="red">NO</span>  &rarr; CREATIVE problem
+         &middot; Rewrite first 3 seconds (lead with result/number)
+         &middot; Add title overlay calling out buyer
+         &middot; Burn in captions
+         &middot; Stronger hook in primary text first line
+         &rarr; Relaunch, wait 72h, re-measure
+  <span class="green">YES</span> &rarr; check CPC
+
+<span class="h">CPC in $0.50-$4?</span>
+  <span class="red">NO</span>  &rarr; usually a CTR or CPM symptom; recheck
+  <span class="green">YES</span> &rarr; check CPL
+
+<span class="h">CPL &le; 10% of new-client revenue?</span>
+  <span class="red">NO</span>  &rarr; FUNNEL problem (click &rarr; conversation)
+         &middot; WhatsApp welcome pre-fill set?
+         &middot; Specific CTA in the ad?
+         &middot; Offer clearly stated at end of video?
+  <span class="green">YES</span> &rarr; campaign is healthy. Scale 20% every 2-3 days.</pre>
+  </div>
+
+  <div class="card-section">
+    <h2>If the budget isn&rsquo;t spending at all</h2>
+    <ol>
+      <li>All ads <strong>approved</strong>?</li>
+      <li>Account <strong>daily spend limit</strong> not maxed?</li>
+      <li>Audience accidentally <strong>too narrow</strong>?</li>
+      <li>WhatsApp <strong>conversion event verified</strong> on Business Manager?</li>
+      <li><strong>&le; 3 ads</strong> per ad set?</li>
+      <li>Try <strong>duplicating the ad set</strong> with a minor rename.</li>
+    </ol>
+  </div>
+
+  <div class="card-section">
+    <h2>Scale / kill / wait</h2>
+    <h3 class="y">Scale</h3>
+    <p>CPL at or below target for 3+ days with &ge; $30 daily spend. Raise budget by 20% every 2&ndash;3 days. Never double overnight (resets learning).</p>
+    <h3 class="y">Kill</h3>
+    <p>After 48h and &ge; $30 spent: CTR &lt; 0.2% <em>or</em> CPL &gt; 2&times; target. Pause; don&rsquo;t mourn.</p>
+    <h3 class="y">Wait</h3>
+    <p>First 48 hours, middling numbers, not enough data. Don&rsquo;t touch.</p>
+  </div>
+
+  <a href="javascript:window.print()" class="print-btn">Print this card</a>
+</main>
+
+<footer class="footer"><div class="container row"><p>&copy; 2026 Mikee &middot; <a href="/license.txt">MIT</a></p></div></footer>
+</body>
+</html>

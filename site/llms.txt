@@ -1,0 +1,48 @@
+# 10dayads.mikee.ai — Free AI Operator for Freelancer Meta Ads
+
+> A free, open AI agent that writes your ads, launches your Meta campaigns, qualifies leads in WhatsApp, and reports on your dashboard every morning. Built for freelancers and consultants running a small-budget direct-response system.
+
+Operated by Mikee Shattuck — mikee@mikee.ai · [mikee.ai](https://mikee.ai/) · [aiinstall.co](https://aiinstall.co/).
+
+**Main pitch:** An AI agent that runs your freelancer ad system while you sleep.
+
+## Sections on the homepage
+
+- What you actually get
+- How the agent works
+- Get the agent
+- The free course
+- Support materials
+- If you want help wiring it up
+- FAQ
+
+## Key URLs
+
+- [/](https://10dayads.mikee.ai/)
+- [/course/01-the-thesis/](https://10dayads.mikee.ai/course/01-the-thesis/)
+- [/course/02-find-your-niche/](https://10dayads.mikee.ai/course/02-find-your-niche/)
+- [/course/03-build-the-package/](https://10dayads.mikee.ai/course/03-build-the-package/)
+- [/course/04-price-it/](https://10dayads.mikee.ai/course/04-price-it/)
+- [/course/05-five-profit-levers/](https://10dayads.mikee.ai/course/05-five-profit-levers/)
+- [/course/06-write-the-ads/](https://10dayads.mikee.ai/course/06-write-the-ads/)
+- [/course/07-launch-the-campaign/](https://10dayads.mikee.ai/course/07-launch-the-campaign/)
+- [/course/08-qualify-leads/](https://10dayads.mikee.ai/course/08-qualify-leads/)
+- [/course/09-read-the-numbers/](https://10dayads.mikee.ai/course/09-read-the-numbers/)
+- [/course/10-the-system/](https://10dayads.mikee.ai/course/10-the-system/)
+- [/downloads/CHECKSUMS.txt](https://10dayads.mikee.ai/downloads/CHECKSUMS.txt)
+- [/downloads/pmf-agent-latest.tar.gz](https://10dayads.mikee.ai/downloads/pmf-agent-latest.tar.gz)
+- [/downloads/pmf-agent-latest.zip](https://10dayads.mikee.ai/downloads/pmf-agent-latest.zip)
+- [/downloads/support-kit.zip](https://10dayads.mikee.ai/downloads/support-kit.zip)
+- [/license.txt](https://10dayads.mikee.ai/license.txt)
+- [/support/dashboard-templates.html](https://10dayads.mikee.ai/support/dashboard-templates.html)
+- [/support/policy-lint-checklist.html](https://10dayads.mikee.ai/support/policy-lint-checklist.html)
+- [/support/pricing-calculator.html](https://10dayads.mikee.ai/support/pricing-calculator.html)
+- [/support/prompt-packs.html](https://10dayads.mikee.ai/support/prompt-packs.html)
+- [/support/troubleshooting-flowchart.html](https://10dayads.mikee.ai/support/troubleshooting-flowchart.html)
+- [/support/whatsapp-6-step-card.html](https://10dayads.mikee.ai/support/whatsapp-6-step-card.html)
+
+## Contact
+
+Email: mikee@mikee.ai · Site: [mikee.ai](https://mikee.ai/)
+
+Last updated: 2026-05-25.

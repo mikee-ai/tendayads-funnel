@@ -1,0 +1,20 @@
+# Default operating mode. "assist" pauses for y/n before any mutating action.
+# "auto" applies fixes within spend caps and logs them.
+mode: assist
+
+# Hard spend ceilings the launcher will refuse to cross.
+spend_cap_daily_usd: 50
+spend_cap_lifetime_usd: 1000
+
+# Target metrics the dashboard analyst evaluates against.
+target_cpl_usd: 5
+target_cpm_min: 7
+target_cpm_max: 30
+target_ctr_min: 0.005
+
+# Models. Orchestrator uses the smartest; subagents use a faster/cheaper one.
+# Computer Use model must support the computer_20250124 tool.
+model_orchestrator: claude-opus-4-7
+model_subagent: claude-sonnet-4-6
+model_computer_use: claude-sonnet-4-6
+computer_use_beta: computer-use-2025-01-24

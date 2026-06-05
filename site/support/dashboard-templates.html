@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Dashboard templates · 10dayads.mikee.ai</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&family=Newsreader:opsz,ital,wght@6..72,0,400..600;6..72,1,400..600&display=swap">
+  <link rel="stylesheet" href="/css/site.css">
+  <link rel="stylesheet" href="/css/support.css">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/favicon-180.png">
+<script src="/_mikee-nav.js" async></script><script src="/_mikee-tracking.js" async></script></head>
+<body>
+
+<header class="topbar">
+  <div class="container row">
+    <a href="/" class="logo">10dayads<span class="dot">.</span>mikee<span class="dot">.</span>ai</a>
+    <nav><a href="/#support">All support</a><a href="/#download" class="cta">Get the agent →</a></nav>
+  </div>
+</header>
+
+<main class="support-wrap">
+  <a href="/#support" class="back">&larr; All support materials</a>
+  <h1>Dashboard templates</h1>
+  <p class="subtitle">Two Google Sheets templates the agent reads and writes. Make your own copy of each, then paste the sheet IDs into <code>config/accounts.yaml</code>.</p>
+
+  <div class="card-section">
+    <h2>1. Leads tracking dashboard</h2>
+    <p>The schema below is what the agent expects. Make a Sheet with one tab per acquisition channel (e.g. <code>whatsapp</code>, <code>instant_form</code>, <code>referral</code>) and these columns:</p>
+
+    <h3>Column schema</h3>
+<pre class="flow">first_name | last_name | email | social_link | date_added |
+date_first_replied | main_problem | main_goal | call_booked (Y/N) |
+call_status | follow_up_date | sales_value | source_campaign |
+tag (hot/warm/cold) | notes</pre>
+
+    <h3>Allowed values for <code>call_status</code></h3>
+    <ul>
+      <li><code>client_booked</code> &mdash; they paid; engagement live</li>
+      <li><code>call_scheduled</code> &mdash; on the calendar but not yet held</li>
+      <li><code>call_held</code> &mdash; call happened, awaiting decision</li>
+      <li><code>client_not_booked</code> &mdash; held, declined</li>
+      <li><code>call_not_scheduled</code> &mdash; never made it onto the calendar</li>
+    </ul>
+
+    <h3>Get the template</h3>
+    <p><a class="btn primary" href="/downloads/leads-tracker.xlsx">Download .xlsx</a> &nbsp; <a class="btn ghost" href="/downloads/leads-tracker.csv">Download .csv</a></p>
+    <p class="microcopy">Upload to Google Sheets, share with your agent service-account email, paste the sheet ID into <code>config/accounts.yaml::leads_dashboard_sheet_id</code>.</p>
+  </div>
+
+  <div class="card-section">
+    <h2>2. Ads tracking dashboard</h2>
+    <p>Per-campaign daily metrics. The agent reads this in the morning to produce the daily report and run the troubleshooting flowchart.</p>
+
+    <h3>Column schema</h3>
+<pre class="flow">date | campaign_name | ad_set | ad | spend_usd | impressions |
+cpm | ctr | link_clicks | cpc | conversions | cpl | notes</pre>
+
+    <h3>Suggested tabs</h3>
+    <ul>
+      <li><code>daily</code> &mdash; one row per ad per day</li>
+      <li><code>campaigns</code> &mdash; one row per campaign with config (objective, budget, conversion location, audience summary)</li>
+      <li><code>creatives</code> &mdash; one row per video file (path, hook angle, kill/scale/wait status)</li>
+    </ul>
+
+    <h3>Get the template</h3>
+    <p><a class="btn primary" href="/downloads/ads-tracker.xlsx">Download .xlsx</a> &nbsp; <a class="btn ghost" href="/downloads/ads-tracker.csv">Download .csv</a></p>
+    <p class="microcopy">Same setup: upload to Sheets, share with service account, paste ID into <code>config/accounts.yaml::ads_dashboard_sheet_id</code>.</p>
+  </div>
+
+  <div class="card-section">
+    <h2>How the agent uses these</h2>
+    <ul>
+      <li><strong>Lead responder</strong> appends new WhatsApp leads to the leads sheet after each reply.</li>
+      <li><strong>Dashboard analyst</strong> pulls yesterday&rsquo;s rows from the ads sheet plus live numbers from Meta&rsquo;s API, climbs the troubleshooting flowchart, and writes the morning report.</li>
+      <li><strong>Orchestrator</strong> reads the leads sheet on request when you ask &ldquo;who do I need to follow up with today?&rdquo;</li>
+    </ul>
+    <p>None of this works if the sheets aren&rsquo;t shared with the agent&rsquo;s Google service account. Set that up once at install.</p>
+  </div>
+
+  <a href="javascript:window.print()" class="print-btn">Print this card</a>
+</main>
+
+<footer class="footer"><div class="container row"><p>&copy; 2026 Mikee &middot; <a href="/license.txt">MIT</a></p></div></footer>
+</body>
+</html>

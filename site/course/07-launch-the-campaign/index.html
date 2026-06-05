@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>07 — Launch the campaign · 10dayads.mikee.ai</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&family=Newsreader:opsz,ital,wght@6..72,0,400..600;6..72,1,400..600&display=swap">
+  <link rel="stylesheet" href="/css/site.css">
+  <link rel="stylesheet" href="/css/course.css">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/favicon-180.png">
+<script src="/_mikee-nav.js" async></script><script src="/_mikee-tracking.js" async></script></head>
+<body>
+
+<header class="topbar">
+  <div class="container row">
+    <a href="/" class="logo">10dayads<span class="dot">.</span>mikee<span class="dot">.</span>ai</a>
+    <nav><a href="/#course">All modules</a><a href="/#download" class="cta">Get the agent →</a></nav>
+  </div>
+</header>
+
+<div class="container course-wrap">
+  <aside class="course-toc">
+    <h4>The course</h4>
+    <ol>
+      <li><a href="/course/01-the-thesis/">The thesis</a></li>
+      <li><a href="/course/02-find-your-niche/">Find a niche that pays</a></li>
+      <li><a href="/course/03-build-the-package/">Build your signature package</a></li>
+      <li><a href="/course/04-price-it/">Price it to your real revenue goal</a></li>
+      <li><a href="/course/05-five-profit-levers/">The five profit levers</a></li>
+      <li><a href="/course/06-write-the-ads/">Write the ads</a></li>
+      <li class="current"><a href="/course/07-launch-the-campaign/">Launch the campaign</a></li>
+      <li><a href="/course/08-qualify-leads/">Qualify leads on WhatsApp</a></li>
+      <li><a href="/course/09-read-the-numbers/">Read your numbers</a></li>
+      <li><a href="/course/10-the-system/">The system: ten days, repeated</a></li>
+    </ol>
+  </aside>
+
+  <article class="lesson">
+    <p class="module-kicker">Module 07</p>
+    <h1>Launch the campaign</h1>
+    <p class="lesson-meta">14 min read · first campaign live at the end</p>
+
+    <p>The agent does the clicking. Your job in this module is to understand what
+    it&rsquo;s clicking and why, so when something needs an exception &mdash; a different
+    objective, a country-specific quirk, a custom audience you already have &mdash; you
+    can override it confidently.</p>
+
+    <h2>The structure of a Meta campaign</h2>
+
+    <p>Every Meta ad sits inside three nested levels. Knowing what each one decides keeps
+    you out of trouble.</p>
+
+    <ul>
+      <li><strong>Campaign</strong> sets the <em>objective</em>. What outcome are you
+      optimizing for? For this strategy, you&rsquo;ll choose Engagement (which is where
+      direct-to-WhatsApp conversions live in the current UI). The campaign also holds your
+      lifetime spend cap.</li>
+      <li><strong>Ad set</strong> sets the <em>audience and budget</em>. Conversion
+      location, targeting, daily budget, schedule, placements. This is where most decisions
+      that affect cost-per-result actually happen.</li>
+      <li><strong>Ad</strong> is the <em>creative itself</em>. The video, the copy, the
+      page identity, the call-to-action button.</li>
+    </ul>
+
+    <p>One campaign &rarr; one ad set &rarr; three ads is the structure you&rsquo;ll start
+    with. One ad set keeps the audience consistent so you can compare the three creatives
+    fairly.</p>
+
+    <h2>The campaign settings</h2>
+
+    <h3>Objective</h3>
+    <p>Engagement, because we want the message-sent event. Don&rsquo;t use Traffic
+    (you&rsquo;ll get cheap clicks from people who never message you) or Leads (uses the
+    Instant Form flow we&rsquo;ll cover as a fallback).</p>
+
+    <h3>Special ad categories</h3>
+    <p>Off, unless you&rsquo;re advertising housing, employment, credit, or social-issue
+    content. The categories restrict your targeting; you don&rsquo;t want that
+    restriction unless you legally must use it.</p>
+
+    <h3>Advantage campaign budget</h3>
+    <p>Off. We&rsquo;re running one ad set; campaign-level budget allocation is for
+    multi-ad-set campaigns where Meta decides where to send the money. Not us.</p>
+
+    <h3>Campaign spending limit</h3>
+    <p>Set it. Pick a number you can absorb if something goes wrong &mdash; typically
+    7&ndash;10x your intended daily budget. This is your safety net; the agent also
+    enforces a separate cap in <code>config/settings.yaml</code>.</p>
+
+    <h2>The ad set settings</h2>
+
+    <h3>Conversion location</h3>
+    <p>Choose <strong>WhatsApp</strong>. The flow goes: someone sees your ad &rarr; taps
+    the &ldquo;Send Message&rdquo; button &rarr; lands in a WhatsApp conversation with you.
+    No landing page, no Instant Form, no friction.</p>
+
+    <p>If you&rsquo;re in a country where WhatsApp isn&rsquo;t available as a Meta
+    conversion event (currently the EU has restrictions), use <strong>Instant Forms</strong>
+    instead and deep-link the form completion screen to WhatsApp. The agent supports both
+    flows; we&rsquo;ll cover the form fields below.</p>
+
+    <h3>Performance goal</h3>
+    <p>Maximize number of conversations. Meta will optimize the auction toward people most
+    likely to actually send you a message, not just see the ad.</p>
+
+    <h3>Budget</h3>
+    <p>$10/day is the starting point. Three days at $10 gives you enough data to know if
+    a creative is alive or dead. If a creative is alive, you raise the budget on the
+    winning ad in 20% steps every couple of days. If you start at $50/day with a
+    creative that turns out to be a dud, you&rsquo;ve burned $150 to learn what $30 would
+    have taught you.</p>
+
+    <h3>Schedule</h3>
+    <p>Start tomorrow at midnight local. Don&rsquo;t set an end date. Run continuously
+    until you decide to kill it.</p>
+
+    <h3>Audience: open targeting</h3>
+    <p>This is the part that makes most people uncomfortable. You will not layer in
+    interests, behaviors, or lookalikes. You will set:</p>
+
+    <ul>
+      <li><strong>Location:</strong> One or two countries where your buyers can afford
+      premium services (US, Canada, UK, Australia, Western Europe, parts of SE Asia).</li>
+      <li><strong>Age:</strong> The realistic range for buyers of your offer. Be wide
+      enough that you don&rsquo;t throttle delivery (e.g. 28&ndash;55).</li>
+      <li><strong>Gender:</strong> All.</li>
+      <li><strong>Languages:</strong> The language your ad is in.</li>
+      <li><strong>Detailed targeting:</strong> EMPTY.</li>
+    </ul>
+
+    <p>The reason: at $10/day, you don&rsquo;t have enough budget to feed a layered
+    audience. Meta&rsquo;s machine learning needs about 50 conversion events per week to
+    optimize well. Open targeting plus your keyword-rich copy is what lets the algorithm
+    learn fastest who responds.</p>
+
+    <p>Once you have proven creatives at scale ($100+/day with consistent results), you
+    can layer in lookalikes of past converters. Not before.</p>
+
+    <h3>Placements</h3>
+    <p>Advantage+ placements (the default). Let Meta decide where to serve the ad. Reels,
+    Stories, Feed, Marketplace &mdash; Meta knows which placement converts for your
+    audience better than you do.</p>
+
+    <h3>Optimization &amp; delivery</h3>
+    <p>Default everything. Don&rsquo;t set cost caps or bid caps in the first 30 days; the
+    auction needs the freedom to learn what your real cost-per-conversation is.</p>
+
+    <h2>The ad settings</h2>
+
+    <h3>Identity</h3>
+    <p>Pick the Facebook Page that represents your business. If you&rsquo;re running
+    Instagram placements, pick the linked Instagram account too.</p>
+
+    <h3>Media</h3>
+    <p>Upload your video. Use the 4:5 or 9:16 aspect ratio for the highest impression
+    quality on mobile (the only thing that matters &mdash; over 95% of impressions are on
+    mobile for this kind of audience).</p>
+
+    <h3>Primary text, headline, description</h3>
+    <p>From the brief in module 6. Paste each in, exactly as written.</p>
+
+    <h3>Call-to-action button</h3>
+    <p>&ldquo;Send Message&rdquo; routed to WhatsApp. The button uses the number on file
+    in your business account; double-check it&rsquo;s the right number.</p>
+
+    <h3>WhatsApp welcome message</h3>
+    <p>When someone taps the button, they land in WhatsApp with a pre-filled message. Set
+    that pre-fill to something specific, like &ldquo;Hi! I saw your ad about &lt;your
+    offer&gt; and I&rsquo;m interested.&rdquo; This pre-fill is what your lead responder
+    keys on to know which campaign produced the lead.</p>
+
+    <h2>The Instant Form fallback</h2>
+
+    <p>If WhatsApp conversion is restricted in your country, the ad set conversion location
+    becomes &ldquo;Instant Forms&rdquo; and you build a short form. Three rules:</p>
+
+    <ol>
+      <li><strong>Keep it short.</strong> Name (auto-fill), email (auto-fill), WhatsApp
+      number (text input), one open-ended &ldquo;what are you working on?&rdquo; question.
+      Four fields total. More and conversion drops.</li>
+      <li><strong>Form privacy: high-intent.</strong> Meta has two intent modes; the
+      high-intent one adds a review step that filters out accidental submits.</li>
+      <li><strong>Completion screen: deep-link to WhatsApp.</strong>
+      <code>https://wa.me/&lt;your number&gt;?text=&lt;pre-filled message&gt;</code> gets
+      them into the same conversation flow as the direct-WhatsApp ads.</li>
+    </ol>
+
+    <h2>Publish, then leave it alone</h2>
+
+    <p>After publish, do not change anything for 72 hours. The algorithm spends the first
+    couple of days in &ldquo;learning&rdquo; phase: it&rsquo;s trying audiences, placements,
+    and creative orderings to figure out what works. Edits during learning reset the
+    learning. If you publish then immediately tweak the headline, you&rsquo;ve effectively
+    paid for a re-launch.</p>
+
+    <p>If the campaign is obviously broken after 24 hours &mdash; not spending at all,
+    flagged for review &mdash; that&rsquo;s a different situation; see module 9 for the
+    troubleshooting flowchart.</p>
+
+    <h2>What the agent automates</h2>
+
+    <p>The launcher subagent drives a real Chromium with your saved Meta session. It
+    clicks through the entire flow above, pausing before each mutating step (in assist
+    mode) to show you a preview and ask y/n. The settings it uses are exactly the ones
+    in this module, with two safety overrides:</p>
+
+    <ul>
+      <li>It refuses to publish if the daily budget you passed exceeds
+      <code>spend_cap_daily_usd</code> in your settings.</li>
+      <li>It re-runs the policy lint from module 6 on the copy before it ever pastes it,
+      so a violation gets caught before Meta sees it.</li>
+    </ul>
+
+    <p>To launch:</p>
+
+    <pre><code>pmf launch --creative ./creatives/variant-1.mp4 --budget 10 --name &quot;Day 1 — Variant 1&quot;</code></pre>
+
+    <p>Watch the browser. Approve each step. The first launch takes about 8 minutes; once
+    you trust it, you can move it to auto mode and it runs in under 3.</p>
+
+    <div class="checklist">
+      <h2>Before module 8</h2>
+      <ul>
+        <li>Your first campaign is live, running at $10/day, with three video variants in
+        one ad set.</li>
+        <li>Lifetime spending limit set on the campaign.</li>
+        <li>WhatsApp welcome message set with a per-campaign pre-fill.</li>
+        <li>You&rsquo;ve checked the live ad on your own Instagram feed (a good sanity
+        check &mdash; if you don&rsquo;t see it within 24 hours, something&rsquo;s
+        wrong).</li>
+        <li>You haven&rsquo;t edited anything since publish.</li>
+      </ul>
+    </div>
+
+    <div class="artifact">
+      <h3>Artifact: the launch checklist (print this)</h3>
+<pre><code># LAUNCH CHECKLIST — &lt;campaign name&gt; — &lt;date&gt;
+
+Campaign
+  [ ] Objective: Engagement
+  [ ] Special ad categories: off (unless legally required)
+  [ ] Advantage campaign budget: off
+  [ ] Campaign spend cap: $ ____ (7-10x daily)
+
+Ad set
+  [ ] Conversion: WhatsApp (or Instant Form &rarr; WhatsApp in EU)
+  [ ] Daily budget: $10 (starting)
+  [ ] Schedule: starts tomorrow 00:00 local, no end date
+  [ ] Locations: ____
+  [ ] Age: ____  Gender: All  Languages: ____
+  [ ] Detailed targeting: EMPTY
+  [ ] Placements: Advantage+
+
+Ad (x3)
+  [ ] Page + Instagram identity correct
+  [ ] Video file: variant-N.mp4
+  [ ] Primary text pasted
+  [ ] 5 headlines pasted
+  [ ] 3 descriptions pasted
+  [ ] CTA: Send Message &rarr; WhatsApp
+  [ ] WhatsApp pre-fill: &quot;Hi! I saw your ad about ____&quot;
+
+Final check
+  [ ] Policy lint: all variants pass
+  [ ] Spend caps in agent settings &gt;= campaign daily
+  [ ] Screenshot of review screen saved
+  [ ] PUBLISH
+</code></pre>
+    </div>
+
+    <div class="nav-strip">
+      <a href="/course/06-write-the-ads/">← Module 06</a>
+      <a href="/course/08-qualify-leads/">Module 08 — Qualify leads on WhatsApp →</a>
+    </div>
+  </article>
+</div>
+
+<footer class="footer"><div class="container row"><p>&copy; 2026 Mikee &middot; <a href="/license.txt">MIT</a></p></div></footer>
+<script src="/js/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>10dayads.mikee.ai — Free AI Operator for Freelancer Meta Ads</title>
+  <meta name="description" content="A free, open AI agent that writes your ads, launches your Meta campaigns, qualifies leads in WhatsApp, and reports on your dashboard every morning. Built for freelancers and consultants running a small-budget direct-response system.">
+  <meta property="og:title" content="10dayads.mikee.ai — A free AI agent that runs your freelancer ad system">
+  <meta property="og:description" content="Free download. Free course. No upsell required.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://10dayads.mikee.ai/">
+  <meta property="og:image" content="https://10dayads.mikee.ai/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="10dayads.mikee.ai — Free AI agent for freelancer Meta ads">
+  <meta name="twitter:description" content="Free download. Free course. No upsell required.">
+  <meta name="twitter:image" content="https://10dayads.mikee.ai/og-image.png">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/favicon-180.png">
+  <link rel="canonical" href="https://10dayads.mikee.ai/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&family=Newsreader:opsz,ital,wght@6..72,0,400..600;6..72,1,400..600&display=swap">
+  <link rel="stylesheet" href="/css/site.css">
+<script src="/_mikee-nav.js" async></script><script src="/_mikee-tracking.js" async></script><!-- AISEO_SCHEMA_START -->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://mikee.ai/#organization", "name": "Mikee Shattuck", "alternateName": ["mikee.ai", "AI Install"], "url": "https://mikee.ai/", "email": "mikee@mikee.ai", "sameAs": ["https://mikee.ai/", "https://aiinstall.co/"], "founder": {"@type": "Person", "@id": "https://mikee.ai/#person", "name": "Mikee Shattuck", "email": "mikee@mikee.ai", "url": "https://mikee.ai/", "jobTitle": "AI install + automation engineer"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "@id": "https://10dayads.mikee.ai/#website", "url": "https://10dayads.mikee.ai/", "name": "10 Day Ads — PMF Agent", "description": "Free AI operator for freelancer Meta ads. Writes your ads, launches Meta campaigns, qualifies WhatsApp leads, and reports on your dashboard every morning. MIT licensed.", "publisher": {"@id": "https://mikee.ai/#organization"}, "inLanguage": "en"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "@id": "https://10dayads.mikee.ai/#software", "name": "10 Day Ads — PMF Agent", "description": "Free AI operator for freelancer Meta ads. Writes your ads, launches Meta campaigns, qualifies WhatsApp leads, and reports on your dashboard every morning. MIT licensed.", "applicationCategory": "MarketingApplication", "operatingSystem": "macOS, Linux, Windows (WSL2)", "url": "https://10dayads.mikee.ai/", "downloadUrl": "https://10dayads.mikee.ai/download/", "license": "https://opensource.org/licenses/MIT", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock"}, "author": {"@id": "https://mikee.ai/#organization"}, "publisher": {"@id": "https://mikee.ai/#organization"}, "featureList": ["Auto-writes Meta ad copy", "Launches campaigns programmatically", "Qualifies WhatsApp leads", "Daily dashboard report", "10-lesson free course"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this actually free? What&rsquo;s the catch?", "acceptedAnswer": {"@type": "Answer", "text": "It&rsquo;s actually free. The catch is that I bet you&rsquo;ll occasionally want to talk to me about something specific to your business, and when you do you&rsquo;ll book a call. That&rsquo;s the entire funnel."}}, {"@type": "Question", "name": "Does the agent work on Mac / Windows?", "acceptedAnswer": {"@type": "Answer", "text": "The agent uses Linux desktop primitives (xdotool + scrot + Chromium) for the human-like clicking layer. On Mac/Windows you can either run it inside a Linux VM, a docker-compose with x11, or wait for the cross-platform port. The non-browser parts (offer coach, ad writer, knowledge brain) work everywhere Python does."}}, {"@type": "Question", "name": "What does it cost to run?", "acceptedAnswer": {"@type": "Answer", "text": "Your Anthropic API key. A typical day of operation &mdash; one campaign launch, a handful of WhatsApp replies, the morning report &mdash; costs $1&ndash;$3 in Claude API tokens. Embeddings and Whisper run locally on your machine for free."}}, {"@type": "Question", "name": "Will Meta ban my ad account?", "acceptedAnswer": {"@type": "Answer", "text": "Meta&rsquo;s terms prohibit automation. The agent uses a real browser with real keyboard/mouse events, which is the same shape as a human VA clicking for you; Meta doesn&rsquo;t treat that the same way as headless browser automation. That said, nothing is guaranteed. Run it on your own accounts. Stay inside the policy lint. Set sane spend caps."}}, {"@type": "Question", "name": "I bought Satya&rsquo;s course. Should I still use this?", "acceptedAnswer": {"@type": "Answer", "text": "Yes &mdash; this agent is built to execute the kind of system her course teaches, not replace the teaching. If you have her materials, drop them into the agent&rsquo;s private knowledge folder; the RAG picks them up automatically and the agent answers your questions in her voice. If you don&rsquo;t, the agent runs on its built-in doctrine and the free course here covers the operational fundamentals."}}, {"@type": "Question", "name": "Where&rsquo;s the source?", "acceptedAnswer": {"@type": "Answer", "text": "In the download. MIT license. Pull requests welcome &mdash; though I&rsquo;m the maintainer of one (1)."}}, {"@type": "Question", "name": "How is the AI clicking &ldquo;like a human&rdquo; different from Selenium / Playwright?", "acceptedAnswer": {"@type": "Answer", "text": "Selenium &amp; Playwright drive the browser through a remote-control API. The browser knows it&rsquo;s being automated (navigator.webdriver and dozens of other signals). This agent drives the OS &mdash; mouse + keyboard events at the X11 layer, screenshots via scrot &mdash; on top of a normal Chromium with your real user profile. The browser itself has no idea anything unusual is happening."}}]}</script>
+<!-- AISEO_SCHEMA_END -->
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container row">
+    <a href="/" class="logo">10dayads<span class="dot">.</span>mikee<span class="dot">.</span>ai</a>
+    <nav>
+      <a href="#what">What it is</a>
+      <a href="#course">Course</a>
+      <a href="#support">Support</a>
+      <a href="#faq">FAQ</a>
+      <a href="#download" class="cta">Get the agent →</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <p class="kicker">Free. Open source. No upsell.</p>
+      <h1>An AI agent that runs your <span class="hl">freelancer ad system</span> while you sleep.</h1>
+      <p class="lede">
+        It coaches you through your offer + pricing. It writes the video scripts and ad copy.
+        It opens Meta Ads Manager in a real browser and launches the campaign for you.
+        It answers WhatsApp leads in your voice. It reads your dashboard every morning,
+        spots what&rsquo;s broken, and tells you exactly what to fix.
+      </p>
+      <p class="lede">
+        Everything below is free. Take it, run it on your own machine, keep what you make.
+      </p>
+      <div class="hero-cta">
+        <a href="#download" class="btn primary">Download the agent</a>
+        <a href="#course" class="btn ghost">Take the course →</a>
+      </div>
+      <p class="microcopy">MIT licensed · Python · Runs locally · Uses your Anthropic API key</p>
+    </div>
+    <aside class="hero-card">
+      <div class="hero-card-head">
+        <span class="dotg"></span><span class="dotg yellow"></span><span class="dotg red"></span>
+        <span class="ttl">~/pmf-agent</span>
+      </div>
+<pre class="terminal"><span class="prompt">$</span> pmf coach
+<span class="agent">Agent</span>: Who are the clients you've loved working with most? One sentence.
+<span class="user">you</span>: Ecommerce shop owners doing $20k&mdash;$100k/mo who need email retention copy.
+
+<span class="agent">Agent</span>: Great. That's specific enough. What outcome did the best one get?
+<span class="user">you</span>: 3x'd their flow revenue in 6 weeks.
+
+<span class="agent">Agent</span>: Signature offer drafted. $4,500, 30-day sprint, 3 tiers. Want to see it?
+<span class="prompt">$</span> pmf write-ads --n 3
+<span class="agent">Agent</span>: 3 variants saved &rarr; data/artifacts/ads_draft.md
+<span class="prompt">$</span> pmf launch --creative ./video.mp4 --budget 10
+<span class="agent">Agent</span>: Opening Chromium. I&rsquo;ll pause before Publish for your y/n.
+<span class="cursor">&#9612;</span></pre>
+    </aside>
+  </div>
+</section>
+
+<section id="what" class="band">
+  <div class="container">
+    <h2>What you actually get</h2>
+    <div class="grid-3">
+      <div class="card">
+        <h3>The agent</h3>
+        <p>Six subagents in one box: an offer coach, an ad-copy writer, a campaign launcher
+        (driving a real Chromium with vision-based clicks &mdash; not selectors), a WhatsApp
+        lead handler, a daily dashboard analyst, and a knowledge brain you can ask anything.</p>
+        <p class="muted">Python, MIT, runs on your hardware.</p>
+      </div>
+      <div class="card">
+        <h3>The course</h3>
+        <p>Ten modules, written for adults with jobs. No fluff, no hour-long videos. Every lesson
+        ends with a checklist + a copy-paste template you can use today. Built specifically to
+        get you from zero to your first profitable campaign in ten days.</p>
+        <p class="muted">Markdown + diagrams. Read in 90 min, work over 10 days.</p>
+      </div>
+      <div class="card">
+        <h3>The support kit</h3>
+        <p>Printable cheatsheets, the troubleshooting flowchart card, the WhatsApp 6-step
+        script card, the policy-lint checklist, ChatGPT prompt packs you can paste, and a
+        leads + ads dashboard template you can copy in one click.</p>
+        <p class="muted">PDFs + Google Sheets templates.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="how" class="band alt">
+  <div class="container">
+    <h2>How the agent works</h2>
+    <div class="pipeline">
+      <div class="step"><span class="num">1</span><h4>Coach</h4><p>It asks you one question at a time until you have a productized offer &mdash; intro, signature, retainer &mdash; with prices that actually math out to your monthly revenue goal.</p></div>
+      <div class="step"><span class="num">2</span><h4>Write</h4><p>It produces 3 video scripts and matching ad copy variants, lint-checked against Meta&rsquo;s policy violations before you ever upload them.</p></div>
+      <div class="step"><span class="num">3</span><h4>Launch</h4><p>It opens a real Chromium browser, logs into Ads Manager with your saved session, and clicks through the entire campaign setup. You watch and approve.</p></div>
+      <div class="step"><span class="num">4</span><h4>Qualify</h4><p>When leads land in WhatsApp, it drafts each reply using a six-step script. You approve each message before it sends.</p></div>
+      <div class="step"><span class="num">5</span><h4>Report</h4><p>Every morning it reads your dashboard, runs the troubleshooting flowchart per campaign, and tells you in one screen what to fix today.</p></div>
+    </div>
+    <p class="callout">
+      It clicks like a human. Mouse paths are curved with overshoot. Typing has a randomized
+      60&ndash;220ms cadence. It runs in a real OS-level browser, not a headless one. Meta&rsquo;s
+      anti-bot fingerprinting looks for the things browser-automation libraries leak;
+      this approach doesn&rsquo;t leak them.
+    </p>
+  </div>
+</section>
+
+<section id="download" class="band download">
+  <div class="container">
+    <h2>Get the agent</h2>
+    <p class="lede">Drop your email, get the link. We&rsquo;ll send occasional updates when the agent ships new capability. Unsubscribe takes one click.</p>
+    <form id="unlock-form" class="unlock" novalidate>
+      <input type="email" name="email" placeholder="you@yourdomain.com" required autocomplete="email">
+      <button type="submit" class="btn primary">Send me the download</button>
+    </form>
+    <p id="unlock-msg" class="microcopy"></p>
+    <div id="download-zone" class="hidden">
+      <h3>Your download links</h3>
+      <ul class="dl-list">
+        <li><a href="/downloads/pmf-agent-latest.zip" class="dl">pmf-agent-latest.zip</a><span class="muted">&nbsp;&middot;&nbsp;Full Python package, SETUP.md inside</span></li>
+        <li><a href="/downloads/pmf-agent-latest.tar.gz" class="dl">pmf-agent-latest.tar.gz</a><span class="muted">&nbsp;&middot;&nbsp;Same thing, tarball</span></li>
+        <li><a href="/downloads/support-kit.zip" class="dl">support-kit.zip</a><span class="muted">&nbsp;&middot;&nbsp;Cheatsheets, scripts, sheet templates</span></li>
+      </ul>
+      <p class="microcopy">SHA256 sums in <a href="/downloads/CHECKSUMS.txt">CHECKSUMS.txt</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section id="course" class="band">
+  <div class="container">
+    <h2>The free course</h2>
+    <p class="lede">Ten modules. Built to be readable on a phone during a coffee break. Each one ends with
+    a checklist + an artifact you produce today.</p>
+    <ol class="modules">
+      <li><a href="/course/01-the-thesis/">01 &mdash; The thesis: why one offer beats ten</a><p>The mistake almost every freelancer makes, and the one shift that gets you off the hourly hamster wheel.</p></li>
+      <li><a href="/course/02-find-your-niche/">02 &mdash; Find a niche that pays</a><p>A 20-minute exercise to pick a client your existing skill can serve at $3K+ per project.</p></li>
+      <li><a href="/course/03-build-the-package/">03 &mdash; Build your signature package</a><p>Three tiers, fixed deliverables, a branded name. The intake form, the process, the deliverable.</p></li>
+      <li><a href="/course/04-price-it/">04 &mdash; Price it to your real revenue goal</a><p>The math: salary, tax, profit, buffer. Why &ldquo;just charge more&rdquo; usually doesn&rsquo;t work, and what does.</p></li>
+      <li><a href="/course/05-five-profit-levers/">05 &mdash; The five profit levers</a><p>Engagement, customer, value, lifetime, efficiency. Pull all five over the next quarter.</p></li>
+      <li><a href="/course/06-write-the-ads/">06 &mdash; Write the ads (with the agent)</a><p>The shape of a working freelancer ad. Hooks, captions, headlines, keywords, policy lint.</p></li>
+      <li><a href="/course/07-launch-the-campaign/">07 &mdash; Launch the campaign</a><p>Meta Ads Manager setup, WhatsApp conversion, Instant Form fallback for EU. The agent does this for you; this lesson teaches the why.</p></li>
+      <li><a href="/course/08-qualify-leads/">08 &mdash; Qualify leads on WhatsApp</a><p>The six-step script that turns a cold &ldquo;hi&rdquo; into a booked discovery call without selling in chat.</p></li>
+      <li><a href="/course/09-read-the-numbers/">09 &mdash; Read your numbers</a><p>CPM, CTR, CPC, CPL. The troubleshooting flowchart. What &ldquo;learning phase&rdquo; really means.</p></li>
+      <li><a href="/course/10-the-system/">10 &mdash; The system: ten days, repeated</a><p>Putting it all together. The weekly cadence. When to scale, when to kill, when to wait.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="support" class="band alt">
+  <div class="container">
+    <h2>Support materials</h2>
+    <p class="lede">Print these. Stick them next to your monitor.</p>
+    <div class="grid-3">
+      <a class="card link" href="/support/troubleshooting-flowchart.html">
+        <h3>Troubleshooting flowchart</h3>
+        <p>One screen. CPM &rarr; CTR &rarr; CPC. What healthy looks like and what to fix at each stage.</p>
+      </a>
+      <a class="card link" href="/support/whatsapp-6-step-card.html">
+        <h3>6-step WhatsApp script</h3>
+        <p>Acknowledge &middot; qualify &middot; hook &middot; invite &middot; schedule &middot; tag. Word-for-word.</p>
+      </a>
+      <a class="card link" href="/support/policy-lint-checklist.html">
+        <h3>Meta policy lint</h3>
+        <p>The 8 things to scrub from your copy before you upload. Skip this and you eat a 30-day ban.</p>
+      </a>
+      <a class="card link" href="/support/prompt-packs.html">
+        <h3>ChatGPT prompt packs</h3>
+        <p>The video script generator, the ad-copy generator, the keyword extractor. Copy-paste ready.</p>
+      </a>
+      <a class="card link" href="/support/dashboard-templates.html">
+        <h3>Dashboard templates</h3>
+        <p>The leads + sales tracking sheet and the ads tracking sheet, both as Google Sheets copies.</p>
+      </a>
+      <a class="card link" href="/support/pricing-calculator.html">
+        <h3>Pricing calculator</h3>
+        <p>Revenue goal &rarr; package prices. Plug in your number, get your three tiers.</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="upsell" class="band cta-band">
+  <div class="container narrow">
+    <h2>If you want help wiring it up</h2>
+    <p>The system is free. If you&rsquo;d rather have me set it up with you on a call &mdash;
+    look at your existing offer, decide your niche, build the first three packages, launch
+    your first campaign &mdash; I do that as a 1:1.</p>
+    <p><a href="https://cal.com/mikee/10dayads-setup" class="btn primary">Book a 45-min setup call &rarr;</a></p>
+    <p class="microcopy">No obligation to book again. One call, one outcome.</p>
+  </div>
+</section>
+
+<section id="faq" class="band">
+  <div class="container narrow">
+    <h2>FAQ</h2>
+
+    <details><summary>Is this actually free? What&rsquo;s the catch?</summary>
+    <p>It&rsquo;s actually free. The catch is that I bet you&rsquo;ll occasionally want to talk
+    to me about something specific to your business, and when you do you&rsquo;ll book a call.
+    That&rsquo;s the entire funnel.</p></details>
+
+    <details><summary>Does the agent work on Mac / Windows?</summary>
+    <p>The agent uses Linux desktop primitives (xdotool + scrot + Chromium) for the
+    human-like clicking layer. On Mac/Windows you can either run it inside a Linux VM,
+    a docker-compose with x11, or wait for the cross-platform port. The non-browser parts
+    (offer coach, ad writer, knowledge brain) work everywhere Python does.</p></details>
+
+    <details><summary>What does it cost to run?</summary>
+    <p>Your Anthropic API key. A typical day of operation &mdash; one campaign launch, a
+    handful of WhatsApp replies, the morning report &mdash; costs $1&ndash;$3 in Claude API
+    tokens. Embeddings and Whisper run locally on your machine for free.</p></details>
+
+    <details><summary>Will Meta ban my ad account?</summary>
+    <p>Meta&rsquo;s terms prohibit automation. The agent uses a real browser with real
+    keyboard/mouse events, which is the same shape as a human VA clicking for you;
+    Meta doesn&rsquo;t treat that the same way as headless browser automation. That said,
+    nothing is guaranteed. Run it on your own accounts. Stay inside the policy lint.
+    Set sane spend caps.</p></details>
+
+    <details><summary>I bought Satya&rsquo;s course. Should I still use this?</summary>
+    <p>Yes &mdash; this agent is built to execute the kind of system her course teaches, not
+    replace the teaching. If you have her materials, drop them into the agent&rsquo;s private
+    knowledge folder; the RAG picks them up automatically and the agent answers your
+    questions in her voice. If you don&rsquo;t, the agent runs on its built-in doctrine and the
+    free course here covers the operational fundamentals.</p></details>
+
+    <details><summary>Where&rsquo;s the source?</summary>
+    <p>In the download. MIT license. Pull requests welcome &mdash; though I&rsquo;m the
+    maintainer of one (1).</p></details>
+
+    <details><summary>How is the AI clicking &ldquo;like a human&rdquo; different from Selenium / Playwright?</summary>
+    <p>Selenium &amp; Playwright drive the browser through a remote-control API. The browser
+    knows it&rsquo;s being automated (<code>navigator.webdriver</code> and dozens of other
+    signals). This agent drives the OS &mdash; mouse + keyboard events at the X11 layer,
+    screenshots via scrot &mdash; on top of a normal Chromium with your real user profile.
+    The browser itself has no idea anything unusual is happening.</p></details>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container row">
+    <p>&copy; 2026 Mikee. Built with care. <a href="https://github.com/">Source</a> &middot; <a href="/license.txt">MIT License</a></p>
+    <p class="muted">Not affiliated with Meta, ChatGPT, or any course author. Methodology credit: <a href="https://wellpaidfreelancers.com">Satya Jaganathan</a>.</p>
+  </div>
+</footer>
+
+<script src="/js/site.js"></script>
+</body>
+</html>
